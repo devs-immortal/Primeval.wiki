@@ -1,3 +1,5 @@
-* Home
-* Getting Started
-    * Creating a Campfire
+## Home
+## Getting Started
+### Creating a Campfire
+### Gathering Ore
+### Pit Firing
