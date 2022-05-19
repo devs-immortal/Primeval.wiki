@@ -15,7 +15,7 @@ Second- Most blocks now require a tool to break them, and thus breaking things w
 ***
 
 
-### Don't know what to start on? Try these: (Do note that this mod is in early alpha and there aren't many features yet added)
+### Don't know what to start on?
 
 * [Create a campfire](https://github.com/devs-immortal/Primeval/wiki/Creating-a-Campfire)
 * [Gather ores from the surface to prepare to make your first tool](https://github.com/devs-immortal/Primeval/wiki/Gathering-Ore)
