@@ -19,5 +19,5 @@ From here you've got some options: (Do note that this mod is in early alpha and 
 
 * [Create a campfire](https://github.com/devs-immortal/Primeval/wiki/Creating-a-Campfire)
 * [Gather ores from the surface to prepare to make your first tool](https://github.com/devs-immortal/Primeval/wiki/Gathering-Ore)
-* Begin to pit fire ceramics
+* [Begin to pit fire ceramics](https://github.com/devs-immortal/Primeval/wiki/Pit-Firing)
 * Build a structure to keep you safe at night
