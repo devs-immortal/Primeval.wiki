@@ -4,6 +4,10 @@ Firstly- Be careful about how you break blocks, almost all natural blocks are pr
 
 Second- Most blocks now require a tool to break them, and thus breaking things with your fist will be excruciatingly slow, so get yourself a set of tools as fast as you can!
 
+
+***
+
+
 From here you've got some options: (Do note that this mod is in early alpha and there aren't many features yet added)
 
 * Create a campfire
