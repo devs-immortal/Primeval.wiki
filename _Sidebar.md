@@ -1,5 +1,5 @@
-## Home
-## Getting Started
-### Creating a Campfire
+## [Home](https://github.com/devs-immortal/Primeval/wiki)
+## [Getting Started](https://github.com/devs-immortal/Primeval/wiki/Getting-Started)
+### [Creating a Campfire](https://github.com/devs-immortal/Primeval/wiki/Creating-a-Campfire)
 ### Gathering Ore
 ### Pit Firing
