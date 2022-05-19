@@ -10,7 +10,7 @@ Second- Most blocks now require a tool to break them, and thus breaking things w
 
 From here you've got some options: (Do note that this mod is in early alpha and there aren't many features yet added)
 
-* Create a campfire
+* [Create a campfire](https://github.com/devs-immortal/Primeval/wiki/Creating-a-Campfire)
 * Gather ores from the surface to prepare to make your first tool
 * Begin to pit fire ceramics
 * Build a structure to keep you safe at night
