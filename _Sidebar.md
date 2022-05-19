@@ -2,4 +2,5 @@
 ## [Getting Started](https://github.com/devs-immortal/Primeval/wiki/Getting-Started)
 ### [Creating a Campfire](https://github.com/devs-immortal/Primeval/wiki/Creating-a-Campfire)
 ### [Gathering Ore](https://github.com/devs-immortal/Primeval/wiki/Gathering-Ore)
-### Pit Firing
+### [Pit Firing](https://github.com/devs-immortal/Primeval/wiki/Pit-Firing)
+### [Pit Firing Metals](https://github.com/devs-immortal/Primeval/wiki/Pit-Firing-Metals)
