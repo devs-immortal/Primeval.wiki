@@ -4,4 +4,6 @@ I'll be adding more to this wiki as more features are added, but hopefully every
 
 I would HIGHLY encourage using Roughly Enough Items (REI) or another recipe guide mod, as many of the recipes in this mod are not related to vanilla recipes.
 
+**NOTE: THIS MOD IS IN AN EARLY ALPHA STATE, AND MANY FEATURES NEED TO BE ADDED. DO NOT EXPECT A COMPLETE MOD!**
+
 Check out [Getting Started](https://github.com/devs-immortal/Primeval/wiki/Getting-Started) for information on what to do!
