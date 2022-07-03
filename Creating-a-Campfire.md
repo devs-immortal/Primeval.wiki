@@ -1,6 +1,6 @@
 To create a campfire, you must have:
 * 2 rocks
-* 1 sticks
+* 1 log
 * 1 straw
 * A cobblestone/stone block where you want the campfire to be built upon
 
